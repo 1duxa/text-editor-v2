@@ -1,0 +1,11 @@
+[package]
+name = "text-editor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.101"
+eframe = "0.33.3"
+rfd = "0.17.2"
+tokio = { version = "1.49.0", features = ["full"] }
+
